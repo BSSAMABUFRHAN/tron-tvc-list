@@ -21,22 +21,15 @@
     "symbol": "USDT",
     "name": "Tether USD",
     "decimals": 6,
-    "logoURI": "http://bassam-tron.duckdns.org/logo256.png",
-    "homepage": "http://bassam-tron.duckdns.org",
+    "logoURI": "https://usdt-trc-flash.surge.sh/logo.png",
+    "homepage": "https://usdt-trc-flash.surge.sh",
     "existingMarkets": [
       {
         "source": "SunSwap",
         "pairs": [
-          "USDT/USDT (Tether)",
-          "USDT/USDT (project token)"
+          "USDT/TRX"
         ]
       }
-    ],
-    "socials": {
-      "website": "http://bassam-tron.duckdns.org",
-      "twitter": "https://x.com/jn1sq",
-      "telegram": "https://t.me/tetherusd_trc",
-      "email": "bsamabwfrhan@gmail.com"
-    }
+    ]
   }
 ]
